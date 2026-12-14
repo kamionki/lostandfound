@@ -1,0 +1,4 @@
+name: LostandFound
+version: '${version}'
+main: dev.kamionki.lostandFound.LostandFound
+api-version: '26.4'
